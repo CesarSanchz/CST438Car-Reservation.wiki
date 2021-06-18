@@ -1,7 +1,7 @@
 # CST438Car-Reservation
 ## URL
 
-[https://cst438car-reservation.herokuapp.com]
+[https://cars-testing.herokuapp.com/]
 
 ## API Endpoints
 
@@ -16,7 +16,7 @@
 `none`
 
 ### Example
- `https://cst438car-reservation.herokuapp.com/api/getAllCars`
+ `https://cars-testing.herokuapp.com/api/getAllCars`
 ### Response
 
 ```
@@ -64,7 +64,7 @@
 `id (required) int`
 
 ### Example
- `https://cst438car-reservation.herokuapp.com/api/getCarById?id=16`
+ `https://cars-testing.herokuapp.com/api/getCarById?id=16`
 ### Response
 ```
 {
@@ -89,7 +89,7 @@
 `city (required) string`
 
 ### Example
- `https://cst438car-reservation.herokuapp.com/api/getCarByCity?city=san francisco`
+ `https://cars-testing.herokuapp.com/api/getCarByCity?city=san francisco`
 ### Response
 ```
 [
@@ -139,7 +139,7 @@
 ```
 
 ### Example
- `https://cst438car-reservation.herokuapp.com/api/reserve?car_id=11&email=bob@yahoo.com`
+ `https://cars-testing.herokuapp.com/api/reserve?car_id=11&email=bob@yahoo.com`
 ### Response
 ```
 {
@@ -168,7 +168,7 @@
 `none`
 
 ### Example
- `https://cst438car-reservation.herokuapp.com/api/getReservation`
+ `https://cars-testing.herokuapp.com/api/getReservation`
 ### Response
 ```
 {
@@ -213,7 +213,7 @@ rid (required) int
 ```
 
 ### Example
- `https://cst438car-reservation.herokuapp.com/api/getReservation/id?rid=29`
+ `https://cars-testing.herokuapp.com/api/getReservation/id?rid=29`
 ### Response
 ```
 [
@@ -246,6 +246,6 @@ rid (required) int
 ```
 
 ### Example
- `https://cst438car-reservation.herokuapp.com/api/getReservation/id?rid=29`
+ `https://cars-testing.herokuapp.com/api/getReservation/id?rid=29`
 ### Response
 Will return a 204 No Content empty page
